@@ -149,7 +149,13 @@ body {
         flex-direction: column;
     }
     .cards-img {
-        height: 170px;
+    width: 100%;
+    height: auto;
+    }
+    .cards-img img {
+    width: 100%;
+    height: auto;
+    display: block;
     }
     .cards-info {
         display: block;
