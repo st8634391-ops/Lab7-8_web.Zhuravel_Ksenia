@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 7-8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="recipe-page">
+        <header class="cap">
+            <h1 class="main-title">Тортики <span class="symbol">&amp;</span> Тістечка</h1>
+        </header>
+        <input type="radio" name="view" id="rb1" class="rb rb-1">
+        <input type="radio" name="view" id="rb2" class="rb rb-2">
+        <input type="radio" name="view" id="rb3" class="rb rb-3">
+        <input type="radio" name="view" id="rb4" class="rb rb-4">
+        <input type="radio" name="view" id="rb5" class="rb rb-5">
+        <input type="radio" name="view" id="rb6" class="rb rb-6" checked>
+        <main class="content">
+            <aside class="fitr">
+                <div class="calories-filter">
+                    <p class="calories-title">Калорії у порції</p>
+                    <input type="range" min="0" max="600" value="400" class="calories-range">
+                    <p class="calories-text">Від 0 до 400 кКал</p>
+                </div>
+                <div class="filter-buttons">
+                    <label for="rb1" class="btn-filter">Пиріг</label>
+                    <label for="rb2" class="btn-filter">Рулет</label>
+                    <label for="rb3" class="btn-filter">Сирники</label>
+                    <label for="rb4" class="btn-filter">Тістечко</label>
+                    <label for="rb5" class="btn-filter">Торт</label>
+                    <label for="rb6" class="btn-filter">Скинути фільтр</label>
+                </div>
+            </aside>
+        <section class="goodies">
+            <article class="cards cake">
+                <div class="cards-img">
+                    <img src="60323324b34642eb8d1ede553b2ff778.jpg" alt="Міні-торт без цукру та випікання" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Торт:</p>
+                    <p class="cards-title">Міні без цукру та випікання</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 114 кКал</p>
+                </div>
+            </article>
+            <article class="cards pastry">
+                <div class="cards-img">
+                    <img src="ddd7bd916f29408a9b3d76a9265ad415.jpg" alt="Швидке тістечко бісквіт" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Тістечко:</p>
+                    <p class="cards-title">Швидкий бісквіт</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 124 кКал</p>
+                </div>
+            </article>
+            <article class="cards cheesecake">
+                <div class="cards-img">
+                    <img src="c13989f624c54a35ae4e36a33ec15b4e.jpg" alt="Кокосові сирники без сиру" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Сирники:</p>
+                    <p class="cards-title">Кокосові без сиру</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 184 кКал</p>
+                </div>
+            </article>
+            <article class="cards cake">
+                <div class="cards-img">
+                    <img src="5d54b60993f64f0fa1f79eff119afd46.jpg" alt="Морквяний торт" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Торт:</p>
+                    <p class="cards-title">Морквяний</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 141 кКал</p>
+                </div>
+            </article>
+            <article class="cards roll">
+                <div class="cards-img">
+                    <img src="1cfbb3677ef741938048497e94a20918.jpg" alt="Рулет з сиром та вишнями" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Рулет:</p>
+                    <p class="cards-title">З сиром та вишнями</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 142 кКал</p>
+                </div>
+            </article>
+            <article class="cards pie">
+                <div class="cards-img">
+                    <img src="055b3589d1b3488ebc8c83ba24c56d89.jpg" alt="Гарбузовий пиріг з тістом філо" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Пиріг:</p>
+                    <p class="cards-title">Гарбузовий з тістом філо</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 113 кКал</p>
+                </div>
+            </article>
+            <article class="cards cake">
+                <div class="cards-img">
+                    <img src="d593ad06d9f946eebb236178e66be051.jpg" alt="Млинцевий торт з ягодами" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Торт:</p>
+                    <p class="cards-title">Млинцевий з ягодами</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 123 кКал</p>
+                </div>
+            </article>
+            <article class="cards pastry">
+                <div class="cards-img">
+                    <img src="064c6932e6f2495a905860a159add5ae.jpg" alt="Корисні тістечка Мурашник" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Тістечко:</p>
+                    <p class="cards-title">Корисний Мурашник</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 348 кКал</p>
+                </div>
+            </article>
+            <article class="cards pastry">
+                <div class="cards-img">
+                    <img src="89c1cc853f944147a93d5589597d7e08.jpg" alt="Корисне горіхове тістечко з полуничним кремом" width="200" height="200">
+                </div>
+                <div class="cards-info">
+                    <p class="cards-category">Тістечко:</p>
+                    <p class="cards-title">Корисне горіхове з полуничним кремом</p>
+                </div>
+                <div class="cards-calories">
+                    <p class="cards-calories-number">Калорії у порції 441 кКал</p>
+                </div>
+            </article>
+        </section>
+        </main>
+        <footer class="info">
+            <p class="contacts">
+                <span class="contacts-label">Контакти:</span> 
+                <a href="mailto:st8634391@stud.duikt.edu.ua" class="email">&#9993; st8634391@stud.duikt.edu.ua</a>
+            </p>
+            <p class="in">&copy; 2026 Smakota</p>
+        </footer>
+    </div>
+</body>
+</html>

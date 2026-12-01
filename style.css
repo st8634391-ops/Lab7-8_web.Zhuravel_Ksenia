@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #2b3a4a;
+    line-height: 1.4;
+}
+.recipe-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.cap {
+    text-align: center;
+    margin: 15px 0 25px;
+}
+.main-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2d3d;
+}
+.main-title .symbol {
+    color: #d9534f;
+    font-style: italic;
+    font-family: Georgia, serif;
+}
+.rb {
+    display: none;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+.fitr {
+    width: 100%;
+}
+.calories-filter {
+    display: none;
+}
+.filter-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.btn-filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef1f5;
+    color: #2b3a4a;
+    padding: 12px 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    user-select: none;
+}
+.btn-filter:hover {
+    background-color: #dde3ea;
+}
+#rb1:checked ~ .content .filter-buttons label[for="rb1"], #rb2:checked ~ .content .filter-buttons label[for="rb2"], #rb3:checked ~ .content .filter-buttons label[for="rb3"], #rb4:checked ~ .content .filter-buttons label[for="rb4"], #rb5:checked ~ .content .filter-buttons label[for="rb5"], #rb6:checked ~ .content .filter-buttons label[for="rb6"] {
+    background-color: #c8d2dc;
+    font-weight: 600;
+    color: #111827;
+}
+.goodies {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+.cards {
+    background-color: #f8f9fa;
+    border: 1px solid #e5e7ed;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease, transform 0.2s ease, opacity 0.3s, filter 0.3s;
+}
+.cards:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+.cards-img {
+    width: 100%;
+    height: 220px;
+}
+.cards-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+.cards-info, .cards-calories {
+    display: none;
+}
+.info {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e7ed;
+    font-size: 13px;
+    color: #4b5563;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.email {
+    color: #2563eb;
+    text-decoration: none;
+}
+.email:hover {
+    text-decoration: underline;
+}
+#rb1:checked ~ .content .goodies .cards:not(.pie), #rb2:checked ~ .content .goodies .cards:not(.roll), #rb3:checked ~ .content .goodies .cards:not(.cheesecake), #rb4:checked ~ .content .goodies .cards:not(.pastry), #rb5:checked ~ .content .goodies .cards:not(.cake) {
+    display: none;
+}
+@media (min-width: 730px) {
+    .recipe-page {
+        padding: 25px 30px;
+    }
+    .main-title {
+        font-size: 34px;
+    }
+    .filter-buttons {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+    .goodies {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .cards {
+        display: flex;
+        flex-direction: column;
+    }
+    .cards-img {
+        height: 170px;
+    }
+    .cards-info {
+        display: block;
+        padding: 12px 15px;
+    }
+    .cards-category {
+        font-size: 14px;
+        color: #6b7280;
+    }
+    .cards-title {
+        font-size: 16px;
+        font-weight: 700;
+        color: #1f2d3d;
+    }
+    .info {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+}
+@media (min-width: 1200px) {
+    .content {
+        display: grid;
+        grid-template-columns: 1fr 270px;
+        gap: 25px;
+        align-items: start;
+    }
+    .fitr {
+        grid-column: 2;
+        grid-row: 1;
+        background-color: #f8f9fa;
+        border: 1px solid #e5e7eb;
+        border-radius: 6px;
+        padding: 20px 15px;
+    }
+    .calories-filter {
+        display: block;
+        margin-bottom: 25px;
+        text-align: center;
+    }
+    .calories-title {
+        font-size: 15px;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #374151;
+    }
+    .calories-range {
+        width: 100%;
+        accent-color: #3b82f6;
+        cursor: pointer;
+    }
+    .calories-text {
+        font-size: 13px;
+        color: #6b7280;
+        margin-top: 8px;
+    }
+    .filter-buttons {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .goodies {
+        grid-column: 1;
+        grid-row: 1;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: stretch; 
+        gap: 20px;
+    }
+    .cards {
+        display: grid;
+        grid-template-columns: 115px 1fr;
+        grid-template-rows: 1fr auto; 
+        padding: 12px;
+        column-gap: 12px;
+    }
+    .cards-img {
+        width: 115px;
+        height: 115px;
+        grid-column: 1;
+        grid-row: 1;
+    }
+    .cards-info {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 0;
+        align-self: start;
+    }
+    .cards-calories {
+        display: block;
+        grid-column: 1 / -1; 
+        grid-row: 2;
+        margin-top: 12px;
+        padding-top: 10px;
+        border-top: 1px solid #e5e7eb;
+        font-size: 13px;
+        color: #6b7280;
+    }
+    .info {
+        align-items: center;
+    }
+    .contacts {
+        flex-direction: row;
+        gap: 6px;
+    }
+}
