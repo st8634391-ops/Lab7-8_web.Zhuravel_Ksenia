@@ -92,13 +92,11 @@ body {
 }
 .cards-img {
     width: 100%;
-    height: 220px;
+    height: auto;
 }
 .cards-img img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top center;
+    height: auto;
     display: block;
 }
 .cards-info, .cards-calories {
@@ -149,13 +147,16 @@ body {
         flex-direction: column;
     }
     .cards-img {
-    width: 100%;
-    height: auto;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
     }
     .cards-img img {
-    width: 100%;
-    height: auto;
-    display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
     }
     .cards-info {
         display: block;
